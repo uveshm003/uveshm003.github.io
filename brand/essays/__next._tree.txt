@@ -9,4 +9,4 @@
 :HL["/brand/_next/static/media/e9a79234aa2c0784-s.p.1-0iuabceimri.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"kind","t":"d","k":"essays","s":["rss.xml","series"]},"h":65632,"c":"$Q2"}]]
-0:{"b":"XSXSh485taPW5KryykXzg","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"UMNE_aZ20pdjwAPXz_4L_","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
