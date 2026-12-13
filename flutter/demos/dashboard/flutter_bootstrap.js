@@ -36,10 +36,13 @@ if (!window._flutter) {
 _flutter.buildConfig = {"engineRevision":"5a2a6a42cce67f965cf540fcecf616faca624aa1","builds":[{"compileTarget":"dart2wasm","renderer":"skwasm","mainWasmPath":"main.dart.wasm","jsSupportRuntimePath":"main.dart.mjs"},{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"}],"useLocalCanvasKit":true};
 
 
-// Every demo shares one copy of the engine and its default font, served next to the demos.
+// Every demo shares one copy of the engine and its default font, served next to the demos:
+// ../engine/ from the demo's base href, so the demos work under any prefix. A full URL, since
+// Flutter reads a bare path as an asset and puts assets/ in front of it.
+const engine = new URL('../engine/', document.baseURI).href
 _flutter.loader.load({
   config: {
-    canvasKitBaseUrl: '/flutter/demos/engine/',
-    fontFallbackBaseUrl: '/flutter/demos/engine/fonts/',
+    canvasKitBaseUrl: engine,
+    fontFallbackBaseUrl: `${engine}fonts/`,
   },
 })
