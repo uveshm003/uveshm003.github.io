@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"engineers-and-brand","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"kind","t":"d","k":"essays","s":["rss.xml","series"]},"h":196672,"c":"$Q2"}]]
-0:{"b":"m2IQT9kZ1eWH7WmrNUfR5","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"0TrSNmQ4CTLbtmbWQm_af","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
