@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"starting-with-ideas","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"kind","t":"d","k":"essays","s":["rss.xml","series"]},"h":196672,"c":"$Q2"}]]
-0:{"b":"rt4guM4Td-nlUU73aoqoK","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"BZb0ETDoFe7ykmdFs1eCe","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
